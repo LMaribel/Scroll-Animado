@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animaciones Scroll</title>
+    <link rel="stylesheet" href="./estilos.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="hero">
+
+        <div class="hero_texts">
+            <h2 class="hero_title">Animation on Scroll</h2>
+        </div>
+
+        <figure class="hero_figure">
+            <img src="./img/mariposa.png" class="hero_img" data-animation="fade">
+        </figure>
+
+    </section>
+    
+    <section class="hero hero--reverse">
+
+        <div class="hero_texts">
+            <h2 class="hero_title">Animation on Scroll</h2>
+        </div>
+
+        <figure class="hero_figure">
+            <img src="./img/prog1.png" class="hero_img" data-animation="show">
+        </figure>
+    </section>
+
+    <section class="hero">
+        
+        <div class="hero_texts">
+            <h2 class="hero_title">Animation on Scroll</h2>
+        </div>
+
+        <figure class="hero_figure">
+            <img src="./img/prog2.png" class="hero_img" data-animation="up">
+        </figure>
+    </section>
+    
+
+    <!-- Se usara la api  IntersectionObserver-->
+    <script src="./main.js"></script>
+    </script>
+</body>
+</html>
